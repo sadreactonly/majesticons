@@ -27,13 +27,24 @@ To get started, add **Majesticons** to your `pubspec.yaml`:
 
 ``` yaml
 dependencies:
-  majesticons: ^1.0.0
+  majesticons: ^1.0.2
 ```
 
 ## Usage
 
 ``` Dart
+import 'package:flutter/material.dart';
 import 'package:majesticons/majesticons.dart';
 
 Icon(Majesticons.heart_solid);
+```
+
+The font is bundled with the package; no additional font configuration is needed.
+
+See [the usage example](example/main.dart). To run the searchable gallery:
+
+```sh
+cd example/example
+flutter pub get
+flutter run
 ```

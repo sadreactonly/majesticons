@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2
+
+- Fix compatibility with Flutter SDKs where IconData is final.
+- Preserve all icon names, code points, and bundled font metadata.
+- Document every icon and add a discoverable usage example.
+- Add package and demo regression tests.
+
 ## 1.0.1 - Release
 
 - 🛠 **Comments Added**

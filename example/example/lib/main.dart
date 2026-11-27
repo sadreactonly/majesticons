@@ -68,7 +68,6 @@ class _MyHomePageState extends State<MyHomePage> {
 
   @override
   Widget build(BuildContext context) {
-    print('All Icons: ${allIcons.length}');
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.title),
